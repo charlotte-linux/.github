@@ -11,11 +11,8 @@
 | [linux-kirin9000c-lts](https://github.com/charlotte-linux/linux-kirin9000c-lts) | Linux 6.18 LTS 主线内核补丁集、设备树、Kconfig 片段与构建脚本 |
 | [kirin9000c-hvgr-dkms](https://github.com/charlotte-linux/kirin9000c-hvgr-dkms) | Maleoon 910（`hvgr_v200`）独立 GPU 内核模块，含 B250 Vulkan 队列 ABI 与 `devfreq` 调频 |
 | [kirin9000c-boot-harness](https://github.com/charlotte-linux/kirin9000c-boot-harness) | 无串口单次安全 GRUB 试启动、自动诊断抓取与 IRQ / UFS 调优脚本 |
-
-## 配套用户态项目
-
-- [meanlint/maleoon910-wayland-compat](https://github.com/meanlint/maleoon910-wayland-compat)：Maleoon 910 原生 GLVND EGL、Mesa GBM 后端与 Flatpak GL 扩展
-- [meanlint/kirin9000c-linux-audio](https://github.com/meanlint/kirin9000c-linux-audio)：PipeWire / PulseAudio 音频路由配置
+| [maleoon910-wayland-compat](https://github.com/charlotte-linux/maleoon910-wayland-compat) | Maleoon 910 原生 GLVND EGL、Mesa GBM 后端、零拷贝 Wayland 桥接与 Flatpak GL 扩展 |
+| [kirin9000c-linux-audio](https://github.com/charlotte-linux/kirin9000c-linux-audio) | PipeWire / PulseAudio 全发行版音频路由与热插拔修复配置 |
 
 ## 声明
 
